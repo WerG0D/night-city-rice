@@ -1,0 +1,4 @@
+{
+ "KPackageStructure":"Plasma/Wallpaper",
+ "KPlugin":{"Id":"io.github.werg0d.midnight","Name":"Night City // Midnight Capri","Description":"An ASCII skyline that reacts to system audio","Icon":"audio-x-generic","Version":"1.6","License":"MIT","EnabledByDefault":true,"Authors":[{"Name":"WerG0D"}]}
+}

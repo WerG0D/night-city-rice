@@ -1,0 +1,95 @@
+{
+  "logo": {
+    "type": "file",
+    "source": "samurai.txt",
+    "color": {
+      "1": "38;2;255;43;64",
+      "2": "38;2;246;247;255"
+    },
+    "padding": {
+      "right": 3
+    },
+    "position": "left"
+  },
+  "display": {
+    "separator": "  "
+  },
+  "modules": [
+    "break",
+    "break",
+    "break",
+    "break",
+    "break",
+    {
+      "type": "command",
+      "key": " ",
+      "text": "shuf -n 1 -e \"CHIPPIN' IN\" \"NEVER FADE AWAY\" \"BLACK DOG\" \"A LIKE SUPREME\" \"THE BALLAD OF BUCK RAVERS\" \"ARCHANGEL\"",
+      "format": "\u001b[1;38;2;255;43;64mS A M U R A I   //   {result}\u001b[0m"
+    },
+    "break",
+    "title",
+    "break",
+    {
+      "type": "os",
+      "key": "[OS]",
+      "keyColor": "36",
+      "keyWidth": 7
+    },
+    {
+      "type": "kernel",
+      "key": "[SYS]",
+      "keyColor": "36",
+      "keyWidth": 7
+    },
+    {
+      "type": "shell",
+      "key": "[SH]",
+      "keyColor": "36",
+      "keyWidth": 7
+    },
+    {
+      "type": "terminal",
+      "key": "[TTY]",
+      "keyColor": "36",
+      "keyWidth": 7
+    },
+    {
+      "type": "de",
+      "key": "[DE]",
+      "keyColor": "36",
+      "keyWidth": 7
+    },
+    {
+      "type": "cpu",
+      "key": "[CPU]",
+      "keyColor": "36",
+      "keyWidth": 7
+    },
+    {
+      "type": "gpu",
+      "key": "[GPU]",
+      "keyColor": "36",
+      "keyWidth": 7
+    },
+    {
+      "type": "memory",
+      "key": "[RAM]",
+      "keyColor": "36",
+      "keyWidth": 7
+    },
+    {
+      "type": "uptime",
+      "key": "[UP]",
+      "keyColor": "36",
+      "keyWidth": 7
+    },
+    "break",
+    {
+      "type": "command",
+      "key": "[FM]",
+      "keyColor": "31",
+      "keyWidth": 7,
+      "text": "fortune -s -n 58 | tr '\\n' ' ' | tr -s '[:space:]' ' '"
+    }
+  ]
+}

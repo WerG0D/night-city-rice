@@ -1,0 +1,14 @@
+add_newline = false
+format = "$directory$git_branch$git_status$cmd_duration$line_break$character"
+[directory]
+format = "[\\[ $path \\]]($style) "
+style = "bold cyan"
+[git_branch]
+format = "[// $branch](purple) "
+[git_status]
+format = "[$all_status$ahead_behind](red) "
+[cmd_duration]
+format = "[$duration](yellow)"
+[character]
+success_symbol = "[>>>](bold cyan)"
+error_symbol = "[!!!](bold red)"
